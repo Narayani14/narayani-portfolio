@@ -28,4 +28,4 @@ Keep `Narayani_C_Resume.pdf` and the `images/` folder beside `index.html` so the
 
 ## Live site
 
-[View the portfolio](ADD_YOUR_NETLIFY_URL_HERE)
+[View the portfolio](https://narayani-c.netlify.app/)
