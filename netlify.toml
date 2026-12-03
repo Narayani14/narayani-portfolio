@@ -1,0 +1,12 @@
+# Static HTML/CSS/JS site — no framework, no package manager, no build step.
+[build]
+  publish = "."
+  command = ""
+
+# The page lives in new-portfolio.html (there is no index.html), so serve it
+# at the site root. A 200 rewrite keeps the URL as "/" so relative asset paths
+# (images/, Narayani_C_Resume.pdf) resolve correctly.
+[[redirects]]
+  from = "/"
+  to = "/new-portfolio.html"
+  status = 200
